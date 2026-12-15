@@ -1,0 +1,27 @@
+name: check-rules
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: 校验规则证据引用
+        run: python pipeline/check_refs.py
+
+      - name: 冒烟测试清洗脚本
+        run: python pipeline/ingest.py --help
+
+      - name: 冒烟测试脱敏脚本
+        run: python pipeline/anonymize.py --help
+
+      - name: 冒烟测试扫描脚本
+        run: python pipeline/lint.py evals/fixtures/sample.md

@@ -1,0 +1,24 @@
+# 原始语料与映射表不入库
+corpus/inbox/*
+!corpus/inbox/.gitkeep
+corpus/private/
+corpus/meetings_public/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# 编辑器
+.vscode/
+.idea/
+*.swp
+
+# 系统
+.DS_Store
+Thumbs.db
+
+# 本地测试产出
+evals/results/
+*.log

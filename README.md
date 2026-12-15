@@ -1,6 +1,6 @@
 # 杜老师科研方法论（组会蒸馏版）
 
-![status](https://img.shields.io/badge/status-v0.2.0-blue)
+![status](https://img.shields.io/badge/status-v0.2.1-blue)
 ![license](https://img.shields.io/badge/license-MIT-green)
 ![corpus](https://img.shields.io/badge/corpus-18%20meetings-orange)
 
